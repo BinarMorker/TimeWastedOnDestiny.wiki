@@ -1,0 +1,1 @@
+This endpoint is the basic functionnality of the website. It returns all account-related data used on the website.
