@@ -1,5 +1,7 @@
 This endpoint is the basic functionnality of the website. It returns all account-related data used on the website.
 
+*Warning*: This endpoint is subject to a caching time of 1 hour. It means that every unique query can only return live data every hour. Each subsequential call will return the same data.
+
 Parameters:
 * console : The console ID for the account (1 for xbox, 2 for playstation)
 * user : The username to search
