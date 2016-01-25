@@ -2,7 +2,7 @@ This endpoint is the basic functionnality of the website. It returns all account
 
 *Warning*: This endpoint is subject to a caching time of 1 hour. It means that every unique query can only return live data every hour. Each subsequential call will return the same data.
 
-The endpoint is accessible at the following address: http:/wastedondestiny.com/api?console=[console]&user=[username]
+The endpoint is accessible at the following address: `http://wastedondestiny.com/api?console=[console]&user=[username]`
 
 Parameters:
 * console : The console ID for the account (1 for xbox, 2 for playstation)
