@@ -1,5 +1,7 @@
 This endpoint returns the current leaderboard, which is made of the first 10 players in the rankings.
 
+The endpoint is accessible at the following address: http:/wastedondestiny.com/api?leaderboard
+
 Parameters:
 * fmt : Format the output for better readability
 
