@@ -5,8 +5,8 @@ Parameters:
 
 Response:
 * leaderboard :
-* * displayName
-* * membershipId
-* * membershipType
-* * timePlayed
-* totalPlayers
+  * displayName : The display name of the player
+  * membershipId : The Bungie account ID of the player (console-binded)
+  * membershipType : The console ID for this account (1 for xbox, 2 for playstation)
+  * timePlayed : The total time played on this account (in seconds)
+* totalPlayers : The number of players in the rankings (not only the ones shown in the leaderboard)
