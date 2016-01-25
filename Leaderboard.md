@@ -1,0 +1,1 @@
+THis endpoint returns the current leaderboard, which is made of the first 10 players in the rankings.
